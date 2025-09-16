@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+:root {
+  --dark: #0000;
+  --SoftBeige: #E3C8AE;
+  --WarmCocoa: #c49979;
+  --RichBurgundy: #7f2e41;
+  --DeepWine: #56131B;
+}
+
+::-webkit-scrollbar{
+    height: 0;
+    width: .5rem;
+}
+
+::-webkit-scrollbar-thumb{
+    background: var(--RichBurgundy);
+    border-radius: 3rem;
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+
+body {
+  font-family: 'Oregano', cursive;
+  background-color: #F8F4F0;
+}
+.banner {
+  border-bottom: 1px solid var(--RichBurgundy);
+  box-shadow: 0 4px 8px #84203791;
+}
+
+h1{
+  font-family: 'Cookie', cursive;
+}
+/* h4{
+  font-family: 'Oregano', cursive;
+} */
