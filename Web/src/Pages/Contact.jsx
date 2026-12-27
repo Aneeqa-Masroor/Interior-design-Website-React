@@ -72,7 +72,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-[#F8F4F0]">
       {/* Hero Section */}
-      <div className="relative w-full h-[50vh] min-h-[430px] overflow-hidden">
+      <div className="relative w-full h-[50vh] min-h-[430px] overflow-hidden mt-[-55px]">
         <div className="absolute inset-0">
           <img
             src="/hero.jpg"

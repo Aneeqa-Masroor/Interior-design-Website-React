@@ -41,7 +41,7 @@ const About = () => {
 
           {/* CTA Button */}
           <Link to={'/gallery'} className="bg-[#8a5d3e] hover:bg-[#945d39] text-[#56131B] px-8 py-4 rounded-full text-lg font-medium transition-all duration-300 hover:shadow-xl hover:translate-y-[-2px]">
-            Discover Our Story
+            Discover Our Gallery
           </Link>
         </div>
       </div>
