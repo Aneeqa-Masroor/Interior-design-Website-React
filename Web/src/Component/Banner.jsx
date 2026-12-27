@@ -1,4 +1,5 @@
 import { useRef, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 function Banner() {
   const buttonRef = useRef(null);
@@ -55,13 +56,13 @@ function Banner() {
           className="relative mt-6 md:mt-8 bg-gradient-to-r from-[#56131B] via-[#ac3651] to-[#56131B] text-[#E3C8AE] px-6 py-2 md:px-8 md:py-3 lg:px-10 lg:py-3 rounded-full font-oregano text-base md:text-lg lg:text-xl tracking-wide shadow-md hover:shadow-[0_10px_25px_rgba(172,54,81,0.4)] transition-all duration-300 ease-in-out overflow-hidden group border-2 border-[#71142A] hover:scale-105 animate-fadeIn delay-300"
         >
           <span className="absolute -inset-8 md:-inset-12 bg-gradient-to-r from-[#56131B]/30 via-[#ac3651]/80 to-[#56131B]/30 rotate-12 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500"></span>
-          <a href="/gallery" className="relative flex items-center justify-center gap-2">
+          <Link to={'/gallery'} className="relative flex items-center justify-center gap-2">
             Explore Our Designs
             <svg className="w-3 h-3 md:w-4 md:h-4 lg:w-5 lg:h-5 transition-transform group-hover:translate-x-2" 
                  fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
             </svg>
-          </a>
+          </Link>
         </button>
       </div>
 
